@@ -2,12 +2,22 @@
   "games": [
     {
       "id": "nft-simulator",
-      "name": "NFT Simalutor",
+      "name": "NFT Simulutor",
       "description": "Симулятор NFT-подарков и торговли.",
       "version": "1.0.0",
       "executable": "NFTSimulator.exe",
       "downloadUrl": "https://github.com/hacksacounts765-art/pasha-launcher-games/releases/download/v1.0/nft-simulator.zip",
       "coverUrl": "https://github.com/hacksacounts765-art/pasha-launcher-games/releases/download/v1.0/nft-simulator-cover.jpg",
+      "preserve": []
+    },
+    {
+      "id": "gpa",
+      "name": "GPA",
+      "description": "Езди, грабь, угоняй машины.",
+      "version": "1.0.0",
+      "executable": "GPA.exe",
+      "downloadUrl": "https://github.com/hacksacounts765-art/pasha-launcher-games/releases/download/v1.0/gpa.zip",
+      "coverUrl": "",
       "preserve": []
     }
   ]
