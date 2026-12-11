@@ -19,6 +19,16 @@
       "downloadUrl": "https://github.com/hacksacounts765-art/pasha-launcher-games/releases/download/v1.0/gpa.zip",
       "coverUrl": "",
       "preserve": []
+    },
+    {
+      "id": "fm",
+      "name": "Фруктовые моря",
+      "description": "Фруктовые Моря» — это 2D-экшен-RPG в пиратско-фруктовом сеттинге (в духе Blox Fruits), где ты качаешь персонажа до 3000 уровня, открываешь новые острова и фармишь врагов и боссов ради белли (฿), мечей и способностей фруктов.",
+      "version": "1.0.0",
+      "executable": "FM.exe",
+      "downloadUrl": "https://github.com/hacksacounts765-art/pasha-launcher-games/releases/download/v1.0/fm.zip",
+      "coverUrl": "",
+      "preserve": []
     }
   ]
 }
