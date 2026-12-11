@@ -2,7 +2,7 @@
   "games": [
     {
       "id": "nft-simulator",
-      "name": "NFT Simulutor",
+      "name": "NFT Simulator",
       "description": "Симулятор NFT-подарков и торговли.",
       "version": "1.0.0",
       "executable": "NFTSimulator.exe",
