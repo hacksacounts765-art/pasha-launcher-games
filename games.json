@@ -39,6 +39,16 @@
       "downloadUrl": "https://github.com/hacksacounts765-art/pasha-launcher-games/releases/download/v1.0/zk.zip",
       "coverUrl": "",
       "preserve": []
+    },
+    {
+      "id": "pasha-mechanic",
+      "name": "Паша механик",
+      "description": "Классно",
+      "version": "1.0.0",
+      "executable": "PashaMechanic.exe",
+      "downloadUrl": "https://github.com/hacksacounts765-art/pasha-launcher-games/releases/download/v1.0/pasha-mechanic.zip",
+      "coverUrl": "",
+      "preserve": []
     }
   ]
 }
